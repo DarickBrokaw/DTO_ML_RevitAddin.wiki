@@ -25,7 +25,7 @@ To install the Revit Event Logger add-in, follow these steps:
 1. Download the repository **v0.0.0.zip** containing the add-in files. 
 2. Copy **DTO.dll**, **DTO.dll.config**, **DTO.addin**, and the **DTOFileManager.exe** files to your Revit Add-Ins folder (usually _`%USERPROFILE%\Documents\Revit\Addins\[Revit_version]`_).
 3. Launch Revit. The add-in will be loaded automatically.
-4. As the software is unsigned you will recive a popup dialog box asking if you want to always load, yes.
+4. As the software is unsigned, you will receive a "Security - Unsigned Add-in" popup asking if you want to "Always Load", yes.
 
 ### **Configuration**
 The log file path is specified in the **DTO.dll.config** file. To change the path, open the file in a text editor and modify the value for the LogFilePath key: 
