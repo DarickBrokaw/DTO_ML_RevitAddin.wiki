@@ -1,4 +1,5 @@
 1. :white_check_mark: Revit Add-in Logger V0.1.0
+1. :construction: external batch file scripting / .exe support
 1. :construction: `Multversion Revit support (21,22,23,24)` v0.2.0
 1. :round_pushpin: Installer v1.0.0
 
