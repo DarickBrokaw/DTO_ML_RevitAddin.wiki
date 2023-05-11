@@ -1,7 +1,7 @@
 # Journey to learn how AI works in Architecture and Engineering
 
-In the midst of a rapidly evolving landscape, the intersection of Artificial Intelligence (AI) and Architecture, and Engineering is driving a paradigm shift in the way we approach building design, and management. This repository is a hands-on approach/ experiment to understand machine learning (AI) and how it can be applied and what it can and cannot do so you can better make strategic decsions about direction, tools, and investments of both human and monitary capital. By leveraging the resources available in this repository, AEC professionals will be better positioned to navigate the complex world of AI and machine learning, and drive their organizations towards success in an ever-changing landscape.
+In the midst of a rapidly evolving landscape, the intersection of Artificial Intelligence (AI) and Architecture, and Engineering is driving a paradigm shift in the way we approach building design, and management. This repository is a hands-on approach/ experiment to understand machine learning (AI) and how it can be applied, and what it can and cannot do so you can better make strategic decisions about direction, tools, and investments of both human and monetary capital. By leveraging the resources available in this repository, AEC professionals will be better positioned to navigate the complex world of AI and machine learning and drive their organizations towards success in an ever-changing landscape.
 
 For more information, explore the sidebar to access relevant topics and resources.
 
-_Stay updated with the latest in AI and AEC by joining our community and contributing to our repositories._
+_Stay updated with the latest in AI and AEC by joining our community and contributing to our Discussions tab above._
