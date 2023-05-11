@@ -1,13 +1,13 @@
-1. Revit Add-in Logger
-1. Multversion Revit support (21,22,23,24)
-1. Installer
-1. Docker
-1. Webserver
-1. Database
-1. Hosting
-1. Connect Revit Add-in Logger to Webserver + DB
-1. Web Frontend to View Data
-1. Machine Learning on Data
-1. Add ML function to webserver to make predictions viewable in frontend
-1. More ML...
-1. Add Revit Ribbion Panel tools tbd
+1. :white_check_mark: Revit Add-in Logger
+1. :construction: `Multversion Revit support (21,22,23,24)`
+1. :round_pushpin: Installer
+1. :round_pushpin:Docker
+1. :round_pushpin: Webserver
+1. :round_pushpin: Database
+1. :round_pushpin: Hosting
+1. :round_pushpin: Connect Revit Add-in Logger to Webserver + DB
+1. :round_pushpin: Web Frontend to View Data
+1. :round_pushpin: Machine Learning on Data
+1. :round_pushpin: Add ML function to webserver to make predictions viewable in frontend
+1. :round_pushpin: More ML...
+1. :round_pushpin: Add Revit Ribbion Panel tools tbd
